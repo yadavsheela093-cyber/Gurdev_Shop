@@ -1,0 +1,29 @@
+[
+ {"category":"Sweets","items":[
+  {"id":"s1","name":"Khoya Plain Burfi","price":280},
+  {"id":"s2","name":"Khoya Pista Burfi","price":315},
+  {"id":"s3","name":"Khoya Roasted Burfi","price":350},
+  {"id":"s4","name":"Khoya Kalakand","price":350},
+  {"id":"s5","name":"Khoya Milk Cake","price":308},
+  {"id":"s6","name":"Pink Sant Pease","price":210},
+  {"id":"s7","name":"Motichoor Laddu","price":126},
+  {"id":"s8","name":"Moti Boondi Laddu","price":112},
+  {"id":"s9","name":"Besan Laddu","price":140},
+  {"id":"s10","name":"Besan Burfi","price":154},
+  {"id":"s11","name":"Badana","price":140}]},
+ {"category":"Snacks","items":[
+  {"id":"n1","name":"Aloo Samosa","unit":"1 piece","price":21},
+  {"id":"n2","name":"Bread Pakoda","unit":"1 piece","price":21},
+  {"id":"n3","name":"Paneer Pakoda","price":140},
+  {"id":"n4","name":"Mix Pakoda","price":112},
+  {"id":"n5","name":"Jawein Matar","price":84},
+  {"id":"n6","name":"Methi Mathi","price":84},
+  {"id":"n7","name":"Namkeen Matar","price":84},
+  {"id":"n8","name":"Kalimirchi Mathi","price":84},
+  {"id":"n9","name":"Namkeen Seviyan","price":84}]},
+ {"category":"Chinese & Fast Food","items":[
+  {"id":"c1","name":"Manchurian Dry","price":84},
+  {"id":"c2","name":"Manchurian Gravy","price":84},
+  {"id":"c3","name":"Noodles","price":70},
+  {"id":"c4","name":"Bonn Burger","unit":"1 piece","price":56}]}
+]

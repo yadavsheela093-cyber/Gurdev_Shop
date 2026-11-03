@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gurdev Sweet Shop | Pure Veg Mithai & Snacks, Pakhowal Road, Ludhiana</title>
+<meta name="description" content="Fresh khoya burfi, laddu, samosa, pakoda and Chinese. 100% pure veg. Order online from Gurdev Sweet Shop, Pakhowal Road, Ludhiana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Rozha+One&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#3d0b19;--wine2:#6e1830;--saffron:#ff8a1f;--gold:#ffc83d;--blush:#fff4ee;--ink:#2b1117;--mute:#8a6b6b;--line:#f0d9d0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--blush);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Rozha One',serif;font-weight:400;line-height:1.1}
+button{font:inherit;cursor:pointer;border:0}a{color:inherit}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+.wrap{max-width:1200px;margin:auto;padding:0 5vw}
+[hidden]{display:none!important}
+nav{position:sticky;top:0;z-index:40;background:rgba(61,11,25,.96);backdrop-filter:blur(8px);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{font-family:'Rozha One',serif;font-size:1.45rem;color:var(--gold);text-decoration:none}
+.links{display:flex;gap:26px;align-items:center}
+.links a{text-decoration:none;font-weight:500;opacity:.9}.links a:hover{color:var(--gold)}
+.cartbtn{background:var(--saffron);color:#fff;border-radius:99px;padding:9px 20px;font-weight:700;display:flex;gap:8px;align-items:center}
+.cartbtn b{background:#fff;color:var(--saffron);border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:.8rem}
+@media(max-width:640px){.links a{display:none}}
+
+.hero{background:var(--wine);color:#fff;padding:60px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:760px;height:760px;right:-140px;top:-120px;border-radius:50%;background:radial-gradient(circle,#ff8a1f 0,#c4501a 45%,transparent 70%);opacity:.55}
+.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,200,61,.16) 1.5px,transparent 1.5px);background-size:28px 28px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;position:relative;z-index:1}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);padding:6px 14px;border-radius:99px;font-size:.88rem;margin-bottom:22px}
+.vdot{display:inline-block;width:15px;height:15px;border:2px solid #22a24a;border-radius:3px;background:#fff;position:relative;flex:none}
+.vdot:after{content:"";position:absolute;inset:2px;background:#22a24a;border-radius:50%}
+.hero h1{font-size:clamp(2.5rem,5.2vw,4.3rem)}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{margin:22px 0 30px;max-width:46ch;font-size:1.1rem;opacity:.9}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;border-radius:99px;padding:14px 30px;font-weight:700;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.p{background:var(--gold);color:var(--wine)}.btn.s{border:2px solid rgba(255,255,255,.5);color:#fff}
+.facts{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap}
+.facts div{font-size:.9rem;opacity:.85}.facts b{display:block;font-family:'Rozha One',serif;font-weight:400;font-size:1.9rem;color:var(--gold);opacity:1}
+/* mascot */
+.mascot{width:min(100%,470px);margin:auto;filter:drop-shadow(0 22px 30px #0007)}
+.mascot svg{width:100%;height:auto;display:block;overflow:visible}
+.bounce{animation:hop 2.8s ease-in-out infinite;transform-origin:210px 400px}
+.wave{animation:wave 1.1s ease-in-out infinite;transform-origin:335px 270px}
+.eyes{animation:blink 5s infinite;transform-origin:210px 234px}
+.pop{animation:pop 3s ease-in-out infinite;transform-origin:330px 60px}
+.tw{animation:tw 2.4s ease-in-out infinite;transform-origin:0 0}.tw.d2{animation-delay:-.8s}.tw.d3{animation-delay:-1.6s}
+@keyframes hop{0%,100%{transform:translateY(0) scale(1,1)}50%{transform:translateY(-14px) scale(.985,1.02)}}
+@keyframes wave{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(14deg)}}
+@keyframes blink{0%,90%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes tw{0%,100%{transform:scale(.5);opacity:.5}50%{transform:scale(1.1);opacity:1}}
+@media(prefers-reduced-motion:reduce){.bounce,.wave,.eyes,.pop,.tw,.marq div{animation:none!important}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.mascot{width:min(88%,360px);margin-top:20px}}
+
+.marq{background:var(--gold);color:var(--wine);overflow:hidden;white-space:nowrap;padding:12px 0;font-family:'Rozha One',serif;font-size:1.2rem}
+.marq div{display:inline-block;animation:slide 45s linear infinite}.marq span{margin:0 20px}.marq span:after{content:"\2726";margin-left:40px;color:var(--wine2)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+section{padding:70px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.sh h2{font-size:clamp(2rem,4vw,3.1rem);color:var(--wine)}.sh p{color:var(--mute);margin-top:6px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-bottom:10px}
+.tile{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:16/10;color:#fff;text-align:left;box-shadow:0 10px 30px #3d0b1930;padding:0;background:#000}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.tile:hover img{transform:scale(1.07)}
+.tile div{position:absolute;inset:auto 0 0 0;padding:40px 20px 18px;background:linear-gradient(transparent,#000c)}
+.tile h3{font-size:1.7rem}.tile span{opacity:.85;font-size:.92rem}
+.search{background:#fff;border:2px solid var(--line);border-radius:99px;padding:11px 20px;font:inherit;width:min(100%,300px)}
+.tools{position:sticky;top:66px;z-index:20;background:var(--blush);padding:12px 0;margin-bottom:6px}
+.tabs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}
+.tab{background:#fff;color:var(--wine);border:2px solid var(--line);border-radius:99px;padding:8px 22px;font-weight:700;white-space:nowrap}
+.tab[aria-pressed=true]{background:var(--wine);color:#fff;border-color:var(--wine)}
+.cathead{font-size:1.8rem;color:var(--wine2);margin:34px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:22px}
+.card{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 6px 24px rgba(61,11,25,.08);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.grid .card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(61,11,25,.18)}
+.ph{position:relative;aspect-ratio:4/3;background:#eee;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.card:hover .ph img{transform:scale(1.06)}
+.fb{width:100%;height:100%;display:grid;place-items:center;font-size:4.2rem;background:radial-gradient(rgba(255,255,255,.28) 2px,transparent 2px) 0 0/18px 18px,linear-gradient(135deg,var(--a),var(--b))}
+.ph .vdot{position:absolute;top:12px;left:12px}
+.pill{position:absolute;right:12px;bottom:12px;background:var(--gold);color:var(--wine);font-weight:700;border-radius:99px;padding:4px 14px;box-shadow:0 4px 12px #0004}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:2px;flex:1}
+.info h3{font-size:1.2rem}.info small{color:var(--mute);min-height:1.3em}
+.bot{margin-top:auto;padding-top:10px;display:flex;justify-content:flex-end}
+.add{background:var(--wine);color:#fff;border-radius:99px;padding:9px 0;width:100%;font-weight:700}.add:hover{background:var(--saffron)}
+.step{display:flex;align-items:center;justify-content:space-between;background:var(--saffron);color:#fff;border-radius:99px;font-weight:700;width:100%}
+.step button{background:none;color:#fff;width:42px;height:38px;font-size:1.3rem}.step span{min-width:24px;text-align:center}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+
+.how{background:var(--wine);color:#fff}.how h2{color:var(--gold);font-size:clamp(2rem,4vw,3rem);margin-bottom:30px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.steps div{background:rgba(255,255,255,.08);border-radius:22px;padding:26px}
+.steps b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--gold);color:var(--wine);margin-bottom:12px;font-size:1.2rem}
+.steps p{opacity:.85;margin-top:6px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.visit h2{font-size:clamp(2rem,4vw,3rem);color:var(--wine);margin-bottom:14px}.visit p{margin:8px 0}
+.mapbox{background:linear-gradient(135deg,#c6e08f,#86bd62);border-radius:28px;min-height:270px;display:grid;place-items:center;text-align:center;padding:30px;color:var(--wine)}
+.mapbox .btn{background:var(--wine);color:#fff;margin-top:14px}
+@media(max-width:760px){.visit{grid-template-columns:1fr}}
+footer{background:var(--ink);color:#e9d2cb;padding:30px 0 90px;font-size:.92rem;text-align:center}
+footer b{color:var(--gold)}footer button{background:none;color:#e9d2cb;text-decoration:underline;margin-left:14px;opacity:.7}
+
+.shade{position:fixed;inset:0;background:#0007;z-index:60;opacity:0;pointer-events:none;transition:.2s}.shade.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:#fff;z-index:70;transform:translateX(105%);transition:transform .28s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;background:var(--wine);color:#fff}.dh h2{font-size:1.5rem;color:var(--gold)}
+.x{background:rgba(255,255,255,.15);color:#fff;border-radius:50%;width:36px;height:36px;font-size:1.2rem}
+.db{padding:18px 22px;overflow:auto;flex:1}
+.line{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line)}
+.line img{width:52px;height:52px;border-radius:12px;object-fit:cover}
+.line .t{flex:1;font-weight:500;font-size:.95rem}.line .t small{display:block;color:var(--mute)}
+.line .step{background:var(--wine);width:auto}.line .step button{width:32px}
+.sum{display:flex;justify-content:space-between;font-weight:700;font-size:1.25rem;margin:16px 0;color:var(--wine)}
+label{display:block;margin-top:12px;font-weight:700;font-size:.9rem}
+input,textarea{width:100%;font:inherit;padding:11px 14px;border:2px solid var(--line);border-radius:12px;margin-top:5px;background:#fffaf8}
+input:focus,textarea:focus{border-color:var(--saffron);outline:0}
+.place{width:100%;margin-top:18px;background:var(--saffron);color:#fff;border-radius:14px;padding:15px;font-weight:700;font-size:1.1rem}.place:disabled{opacity:.55}
+.msg{margin-top:14px;padding:12px 14px;border-radius:12px}.msg.err{background:#fde3e3;color:#8a1c1c}.msg.ok{background:#e4f5d6;color:#2b5a14}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;background:var(--saffron);color:#fff;border-radius:16px;padding:14px 20px;display:none;justify-content:space-between;font-weight:700;box-shadow:0 10px 30px #0005}
+.bar.on{display:flex}@media(min-width:900px){.bar{display:none!important}}
+.toast{position:fixed;left:50%;top:78px;transform:translate(-50%,-30px);background:var(--ink);color:#fff;padding:10px 20px;border-radius:99px;z-index:120;opacity:0;transition:.25s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* admin panel (same page) */
+.adm{position:fixed;inset:0;z-index:100;background:var(--blush);overflow:auto}
+.adm header{background:var(--wine);color:var(--gold);padding:14px 5vw;display:flex;justify-content:space-between;align-items:center;font-family:'Rozha One',serif;font-size:1.4rem}
+.adm main{max-width:960px;margin:auto;padding:20px 5vw 60px}
+.atabs{display:flex;gap:10px;margin:6px 0 18px;flex-wrap:wrap}
+.atabs button{background:#fff;color:var(--wine);border:2px solid var(--wine);border-radius:99px;padding:8px 20px;font-weight:700}.atabs button.on{background:var(--wine);color:#fff}
+.o,.d{background:#fff;border-radius:18px;padding:16px 18px;margin-bottom:14px;box-shadow:0 4px 16px #3d0b1814}
+.o h3{font-size:1.25rem;margin-bottom:6px}.st{font-family:'DM Sans';font-size:.8rem;font-weight:700;background:var(--gold);padding:2px 12px;border-radius:99px;margin-left:6px;vertical-align:middle}
+.st.new{background:#ff5d5d;color:#fff}.st.delivered{background:#9bd27a}.st.cancelled{background:#ccc}
+.o .acts{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}.o .acts button{background:#fff;border:2px solid var(--line);border-radius:99px;padding:5px 14px;font-weight:600}.o .acts button.cur{background:var(--wine);color:#fff;border-color:var(--wine)}
+.d{display:flex;gap:14px;align-items:center}.d img,.d .no{width:86px;height:64px;object-fit:cover;border-radius:12px;background:#eee;display:grid;place-items:center;font-size:.7rem;color:#888;flex:none}.d .n{flex:1;font-weight:600}
+.d input{width:auto;max-width:200px;padding:6px;margin:0}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top">Gurdev Sweet Shop</a>
+  <div class="links"><a href="#menu">Menu</a><a href="#how">How it works</a><a href="#visit">Visit us</a>
+    <button class="cartbtn" id="open">Cart <b id="cnt">0</b></button></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="badge"><i class="vdot"></i> 100% pure vegetarian</span>
+    <h1>Sweeten your day with Gurdev's fresh mithai.</h1>
+    <p>Pure veg sweets, hot snacks and Chinese from our kitchen on Pakhowal Road, Ludhiana. Order online in a few taps and we will deliver to your door.</p>
+    <div class="cta"><a class="btn p" href="#menu">Order now</a><a class="btn s" href="#visit">Find the shop</a></div>
+    <div class="facts"><div><b id="nDish">24</b>dishes on the menu</div><div><b>100%</b>pure veg</div><div><b>3</b>kinds of food</div></div>
+  </div>
+  <div class="mascot" aria-hidden="true">
+<svg viewBox="0 0 420 430" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="lg" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffc46b"/><stop offset=".55" stop-color="#ff8a1f"/><stop offset="1" stop-color="#c4470a"/></radialGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.4" fill="#ffd27a" opacity=".7"/><circle cx="12" cy="11" r="2.2" fill="#b8400a" opacity=".35"/></pattern>
+<clipPath id="mc"><path d="M175 283 Q210 345 245 283Z"/></clipPath>
+</defs>
+<ellipse cx="210" cy="416" rx="120" ry="12" fill="#000" opacity=".3"/>
+<g class="tw1"><g transform="translate(38 150)"><path class="tw" d="M0-14Q0 0 14 0Q0 0 0 14Q0 0-14 0Q0 0 0-14Z" fill="#ffc83d"/></g></g>
+<g transform="translate(70 70)"><path class="tw d2" d="M0-10Q0 0 10 0Q0 0 0 10Q0 0-10 0Q0 0 0-10Z" fill="#fff"/></g>
+<g transform="translate(398 320)"><path class="tw d3" d="M0-12Q0 0 12 0Q0 0 0 12Q0 0-12 0Q0 0 0-12Z" fill="#ffc83d"/></g>
+<g class="bounce">
+<ellipse cx="160" cy="397" rx="32" ry="15" fill="#6e1830"/><ellipse cx="260" cy="397" rx="32" ry="15" fill="#6e1830"/>
+<path d="M92 285Q55 305 68 340" stroke="#e8740f" stroke-width="22" stroke-linecap="round" fill="none"/><circle cx="68" cy="342" r="21" fill="#fff"/>
+<circle cx="210" cy="250" r="140" fill="url(#lg)"/><circle cx="210" cy="250" r="140" fill="url(#dots)"/>
+<ellipse cx="148" cy="190" rx="48" ry="24" fill="#fff" opacity=".3" transform="rotate(-35 148 190)"/>
+<path d="M210 62Q198 28 226 12Q224 42 210 62Z" fill="#ffc83d"/>
+<path d="M120 140Q125 72 210 62Q295 72 300 140Q210 168 120 140Z" fill="#e63946"/>
+<path d="M134 122Q210 94 286 122M127 106Q210 74 293 106" stroke="#a81c2c" stroke-width="4" fill="none" opacity=".7"/>
+<path d="M121 139Q210 167 299 139" stroke="#ffc83d" stroke-width="12" fill="none"/>
+<circle cx="210" cy="153" r="12" fill="#fff"/><circle cx="210" cy="153" r="7" fill="#ffc83d"/>
+<path d="M150 204Q170 190 190 204M230 204Q250 190 270 204" stroke="#3a1a0a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<g class="eyes"><ellipse cx="170" cy="234" rx="18" ry="22" fill="#fff"/><ellipse cx="250" cy="234" rx="18" ry="22" fill="#fff"/>
+<circle cx="173" cy="238" r="10" fill="#2b1117"/><circle cx="253" cy="238" r="10" fill="#2b1117"/><circle cx="177" cy="232" r="4" fill="#fff"/><circle cx="257" cy="232" r="4" fill="#fff"/></g>
+<circle cx="128" cy="288" r="19" fill="#ff5f7a" opacity=".5"/><circle cx="292" cy="288" r="19" fill="#ff5f7a" opacity=".5"/>
+<path d="M175 283Q210 345 245 283Z" fill="#7a1020"/><ellipse cx="210" cy="308" rx="17" ry="9" fill="#ff7b8a" clip-path="url(#mc)"/>
+<path d="M163 280Q186 260 210 273Q234 260 257 280" stroke="#3a1a0a" stroke-width="8" stroke-linecap="round" fill="none"/>
+<g class="wave"><path d="M335 270Q380 252 383 207" stroke="#e8740f" stroke-width="22" stroke-linecap="round" fill="none"/><circle cx="383" cy="196" r="23" fill="#fff"/><circle cx="366" cy="182" r="9" fill="#fff"/></g>
+</g>
+<g class="pop"><rect x="298" y="6" width="116" height="52" rx="26" fill="#fff"/><path d="M322 56L308 80L346 56Z" fill="#fff"/>
+<text x="356" y="40" text-anchor="middle" font-family="'Rozha One',serif" font-size="22" fill="#6e1830">Welcome!</text></g>
+</svg></div>
+</div></header>
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+
+<section id="menu"><div class="wrap">
+  <div class="sh"><div><h2>What are you craving?</h2><p>Pick a category or search for a dish.</p></div></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="sh" style="margin-top:34px"><div><h2>Our menu</h2></div><input class="search" id="q" type="search" placeholder="Search, e.g. laddu" aria-label="Search the menu"></div>
+  <div class="tools"><div class="tabs" id="tabs"></div></div>
+  <div id="box"><div class="empty">Loading the menu...</div></div>
+</div></section>
+
+<section class="how" id="how"><div class="wrap">
+  <h2>Order in three steps</h2>
+  <div class="steps">
+    <div><b>1</b><h3>Choose your dishes</h3><p>Browse sweets, snacks and Chinese. Tap Add on what you like.</p></div>
+    <div><b>2</b><h3>Send your order</h3><p>Enter your name, phone number and address, then tap Place order.</p></div>
+    <div><b>3</b><h3>We call to confirm</h3><p>We phone you, confirm the delivery charge and prepare everything fresh.</p></div>
+  </div>
+</div></section>
+
+<section id="visit"><div class="wrap visit">
+  <div><h2>Visit Gurdev Sweet Shop</h2>
+    <p><strong>Address:</strong> Pakhowal Road, West Ludhiana, Punjab</p>
+    <p><strong>Known for:</strong> Mithai, Chinese and street food</p>
+    <p><strong>FSSAI Lic. No.:</strong> 22125026000208</p><p id="phoneLine"></p></div>
+  <div class="mapbox"><div><h3 style="font-size:1.8rem">Find us on the map</h3><p>Pakhowal Road, Ludhiana</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gurdev+Sweet+Shop+Pakhowal+Road+Ludhiana">Open in Google Maps</a></div></div>
+</div></section>
+<footer><b>Gurdev Sweet Shop</b> &middot; Pakhowal Road, Ludhiana &middot; FSSAI 22125026000208 <button id="shopLogin">Shop login</button></footer>
+
+<div class="bar" id="bar"><span id="barN">0 items</span><span id="barT">View cart</span></div>
+<div class="toast" id="toast"></div><div class="shade" id="shade"></div>
+<aside class="drawer" id="drawer" aria-label="Your cart">
+  <div class="dh"><h2>Your cart</h2><button class="x" id="close" aria-label="Close cart">&times;</button></div>
+  <div class="db"><div id="lines"></div>
+    <div class="sum"><span>Total</span><span id="sum">&#8377;0</span></div>
+    <form id="form" novalidate>
+      <label>Your name<input name="name" autocomplete="name"></label>
+      <label>Mobile number<input name="phone" inputmode="numeric" maxlength="10" autocomplete="tel" placeholder="10-digit number"></label>
+      <label>Delivery address<textarea name="address" rows="3" autocomplete="street-address"></textarea></label>
+      <label>Note (optional)<input name="note" placeholder="e.g. less sweet, extra packing"></label>
+      <button class="place" id="place" type="submit">Place order</button><div id="msg" role="status"></div>
+    </form></div>
+</aside>
+
+<div class="adm" id="adm" hidden>
+  <header><span>Shop dashboard</span><button class="x" id="admClose" aria-label="Close">&times;</button></header>
+  <main>
+    <div id="login"><p>Enter the shop admin key to see orders.</p><br><input id="key" type="password" placeholder="Admin key" style="max-width:280px"> <button class="place" id="go" style="width:auto;padding:11px 28px;margin:0">Open</button><div id="aerr" class="msg err" hidden></div></div>
+    <div id="app" hidden>
+      <div class="atabs"><button id="t1" class="on">Orders <span id="newN"></span></button><button id="t2">Dish photos</button></div>
+      <p style="color:var(--mute);margin-bottom:14px" id="live">New orders appear here automatically.</p>
+      <div id="orders"></div><div id="photos" hidden></div>
+    </div>
+  </main>
+</div>
+
+<script>
+const $=s=>$d.querySelector(s),$d=document,R=n=>'\u20B9'+n.toLocaleString('en-IN');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PAL=[['#ffb347','#e8505b'],['#f7d060','#e07b39'],['#8fd18f','#2f8f64']];
+let cats=[],byId={},cart={},tab='All',phone='';
+const emoji=n=>{n=n.toLowerCase();if(/samosa/.test(n))return'\u{1F95F}';if(/pakoda/.test(n))return'\u{1F9C6}';if(/noodle/.test(n))return'\u{1F35C}';if(/burger/.test(n))return'\u{1F354}';if(/manchurian/.test(n))return'\u{1F962}';if(/laddu/.test(n))return'\u{1F7E0}';if(/mathi|matar|seviyan/.test(n))return'\u{1F968}';return'\u{1F36C}'};
+const pic=i=>i.image?`<img src="${i.image}" alt="${i.name}" loading="lazy" onerror="this.outerHTML='<div class=&quot;fb&quot; style=&quot;--a:${PAL[i.ci][0]};--b:${PAL[i.ci][1]}&quot;>${emoji(i.name)}</div>'">`:`<div class="fb" style="--a:${PAL[i.ci][0]};--b:${PAL[i.ci][1]}">${emoji(i.name)}</div>`;
+
+async function loadMenu(){let d;try{const r=await fetch('/api/menu');if(!r.ok)throw 0;d=await r.json()}catch(e){const m=await(await fetch('menu.json')).json();d={phone:'',menu:m}}
+ phone=d.phone;cats=d.menu;byId={};
+ cats.forEach((c,ci)=>c.items.forEach(i=>{i.ci=ci;i.cat=c.category;if(!i.image)i.image='images/'+i.id+'.png';byId[i.id]=i}));
+ if(phone)$('#phoneLine').innerHTML='<strong>WhatsApp / Call:</strong> <a href="https://wa.me/'+phone+'">+'+phone+'</a>';
+ $('#nDish').textContent=Object.keys(byId).length;marq();tiles();tabs();render();cartUI()}
+loadMenu().catch(()=>$('#box').innerHTML='<div class="empty"><b>The menu could not load.</b><br>Start the server with <code>node server.js</code> and open <code>http://localhost:3000</code>.</div>');
+
+function marq(){const n=Object.values(byId).map(i=>`<span>${i.name}</span>`).join('');$('#marq').innerHTML=n+n}
+function tiles(){const rep=['s2','n1','c1'];$('#tiles').innerHTML=cats.map((c,k)=>{const i=byId[rep[k]]||c.items[0];
+ return`<button class="tile" data-c="${c.category}">${pic(i)}<div><h3>${c.category}</h3><span>${c.items.length} dishes</span></div></button>`}).join('');
+ $d.querySelectorAll('.tile').forEach(t=>t.onclick=()=>{tab=t.dataset.c;tabs();render();$('.tools').scrollIntoView({behavior:'smooth'})})}
+function tabs(){$('#tabs').innerHTML=['All',...cats.map(c=>c.category)].map(n=>`<button class="tab" aria-pressed="${n===tab}" data-t="${n}">${n}</button>`).join('');
+ $d.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{tab=b.dataset.t;tabs();render()})}
+const ctl=i=>cart[i.id]?`<div class="step"><button data-m="${i.id}" aria-label="Remove one ${i.name}">&minus;</button><span>${cart[i.id]} in cart</span><button data-p="${i.id}" aria-label="Add one ${i.name}">+</button></div>`:`<button class="add" data-p="${i.id}">Add to cart</button>`;
+function render(){const q=$('#q').value.trim().toLowerCase();let h='';
+ cats.filter(c=>tab==='All'||c.category===tab).forEach(c=>{const list=c.items.filter(i=>!q||i.name.toLowerCase().includes(q));if(!list.length)return;
+  h+=`<h3 class="cathead">${c.category}</h3><div class="grid">`+list.map(i=>`<article class="card"><div class="ph">${pic(i)}<i class="vdot"></i><span class="pill">${R(i.price)}</span></div><div class="info"><h3>${i.name}</h3><small>${i.unit||''}</small><div class="bot">${ctl(i)}</div></div></article>`).join('')+'</div>'});
+ $('#box').innerHTML=h||'<div class="empty">No dish found. Try another name.</div>';bind()}
+function bind(){$d.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>chg(b.dataset.p,1));$d.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>chg(b.dataset.m,-1))}
+function chg(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];if(d>0)toast(byId[id].name+' added');render();cartUI()}
+function cartUI(){let s=0,n=0;const ids=Object.keys(cart).filter(id=>byId[id]);
+ $('#lines').innerHTML=ids.length?ids.map(id=>{const i=byId[id],q=cart[id];s+=i.price*q;n+=q;
+  return`<div class="line">${i.image?`<img src="${i.image}" alt="">`:''}<div class="t">${i.name}<small>${R(i.price)} each</small></div><div class="step"><button data-m="${id}" aria-label="Remove one">&minus;</button><span>${q}</span><button data-p="${id}" aria-label="Add one">+</button></div><b>${R(i.price*q)}</b></div>`}).join(''):'<div class="empty">Your cart is empty.<br>Add something tasty from the menu.</div>';
+ $('#sum').textContent=R(s);$('#cnt').textContent=n;$('#barN').textContent=n+(n===1?' item':' items');$('#barT').textContent=R(s)+'  \u00B7  View cart';$('#bar').classList.toggle('on',n>0);bind()}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),1500)}
+const tg=o=>{$('#drawer').classList.toggle('on',o);$('#shade').classList.toggle('on',o)};
+$('#open').onclick=$('#bar').onclick=()=>tg(true);$('#close').onclick=$('#shade').onclick=()=>tg(false);
+$d.addEventListener('keydown',e=>e.key==='Escape'&&(tg(false),admClose()));$('#q').oninput=render;
+
+$('#form').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target),m=$('#msg'),b=$('#place');
+ const items=Object.entries(cart).map(([id,qty])=>({id,qty}));b.disabled=true;m.className='msg';m.textContent='Sending your order...';
+ try{const r=await fetch('/api/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.get('name'),phone:f.get('phone'),address:f.get('address'),note:f.get('note'),items})});
+  const d=await r.json();if(!r.ok)throw new Error(d.error||'Something went wrong.');
+  m.className='msg ok';m.innerHTML=`<b>Order ${d.id} received (${R(d.total)}).</b><br>We will call you shortly to confirm.`;cart={};e.target.reset();render();cartUI();
+ }catch(x){m.className='msg err';m.textContent=x.message}b.disabled=false};
+
+/* ---------- shop dashboard (same website) ---------- */
+let KEY=sessionStorage.gk||'',known=-1,poll=null;
+const AH=()=>({'Content-Type':'application/json','x-admin-key':KEY});
+function beep(){try{const a=new(window.AudioContext||window.webkitAudioContext)(),o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);o.frequency.value=880;g.gain.value=.15;o.start();o.stop(a.currentTime+.35)}catch{}}
+function admOpen(){$('#adm').hidden=false;$d.body.style.overflow='hidden';if(KEY)admLoad();else{$('#login').hidden=false;$('#app').hidden=true}poll=setInterval(()=>KEY&&admLoad(),6000)}
+function admClose(){$('#adm').hidden=true;$d.body.style.overflow='';clearInterval(poll);if(location.hash==='#admin')history.replaceState(null,'',location.pathname)}
+async function admLoad(){
+ const r=await fetch('/api/orders',{headers:AH()});
+ if(!r.ok){KEY='';sessionStorage.removeItem('gk');$('#login').hidden=false;$('#app').hidden=true;const e=$('#aerr');e.hidden=false;e.textContent='Wrong admin key. Try again.';return}
+ sessionStorage.gk=KEY;$('#login').hidden=true;$('#app').hidden=false;const os=await r.json();
+ if(known>=0&&os.length>known){beep();toast('New order received!')}known=os.length;
+ const nn=os.filter(o=>o.status==='new').length;$('#newN').textContent=nn?'('+nn+' new)':'';
+ $('#live').textContent='Live: checking for new orders every few seconds. Last check '+new Date().toLocaleTimeString();
+ $('#orders').innerHTML=os.length?os.map(o=>`<div class="o"><h3>${esc(o.id)} &middot; ${R(o.total)} <span class="st ${o.status}">${o.status}</span></h3>
+  <div><b>${esc(o.name)}</b> &middot; <a href="tel:${esc(o.phone)}">${esc(o.phone)}</a></div><div>${esc(o.address)}</div>${o.note?`<div><i>Note: ${esc(o.note)}</i></div>`:''}
+  <div style="margin-top:6px">${o.items.map(i=>esc(i.qty+' x '+i.name)).join(', ')}</div><small style="color:var(--mute)">${new Date(o.createdAt).toLocaleString()}</small>
+  <div class="acts">${['new','preparing','delivered','cancelled'].map(s=>`<button class="${o.status===s?'cur':''}" data-o="${esc(o.id)}" data-s="${s}">${s}</button>`).join('')}</div></div>`).join(''):'<div class="o">No orders yet. They will show up here the moment a customer orders.</div>';
+ $d.querySelectorAll('[data-o]').forEach(b=>b.onclick=async()=>{await fetch('/api/orders/'+b.dataset.o,{method:'PATCH',headers:AH(),body:JSON.stringify({status:b.dataset.s})});admLoad()});
+ if(!$('#photos').dataset.on||$('#photos').dataset.stale){$('#photos').dataset.on=1;delete $('#photos').dataset.stale;
+  $('#photos').innerHTML=cats.map(c=>`<h3 style="margin:14px 0 10px">${c.category}</h3>`+c.items.map(i=>`<div class="d">${i.image?`<img src="${i.image}" alt="">`:'<div class="no">No photo</div>'}<span class="n">${i.name}</span><input type="file" accept="image/*" data-id="${i.id}"></div>`).join('')).join('');
+  $d.querySelectorAll('input[type=file]').forEach(f=>f.onchange=()=>up(f))}}
+function up(f){const file=f.files[0];if(!file)return;const img=new Image();img.onload=async()=>{
+ const s=Math.min(1,900/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=img.width*s;c.height=img.height*s;c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+ const r=await fetch('/api/photo',{method:'POST',headers:AH(),body:JSON.stringify({id:f.dataset.id,dataUrl:c.toDataURL('image/jpeg',.88)})});
+ if(r.ok){await loadMenu();$('#photos').dataset.stale=1;admLoad();toast('Photo updated')}else toast('Upload failed')};img.src=URL.createObjectURL(file)}
+$('#go').onclick=()=>{KEY=$('#key').value;$('#aerr').hidden=true;admLoad()};$('#key').onkeydown=e=>e.key==='Enter'&&$('#go').click();
+$('#t1').onclick=()=>{$('#orders').hidden=false;$('#photos').hidden=true;$('#t1').className='on';$('#t2').className=''};
+$('#t2').onclick=()=>{$('#orders').hidden=true;$('#photos').hidden=false;$('#t2').className='on';$('#t1').className=''};
+$('#shopLogin').onclick=admOpen;$('#admClose').onclick=admClose;if(location.hash==='#admin')admOpen();
+cartUI();
+</script>
+</body>
+</html>
